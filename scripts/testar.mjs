@@ -449,6 +449,21 @@ await construcao('a pré-visualização (--base=/flores-essencias): fechada aos 
   const publicado = lerSaida(pasta, js);
   for (const f of SCRIPTS) assert.ok(publicado.includes(lerRaiz(`src/scripts/${f}`)), `o ${js} não leva o src/scripts/${f} tal e qual`);
 });
+/* (22 nov 2026, o Renato) A livre resolução diz o prazo e onde estão as condições, sem empurrar o cliente
+   para desistir: nada de «sem dar justificação», «sem indicar o motivo», «basta dizer-nos» nem «como
+   desistir»/«vê como». O «sem demora injustificada» (o dever de quem devolve) é legítimo. */
+await construcao('a desistência sem frases que empurram o cliente para desistir (desistir, termos e como encomendar)', () => {
+  const { pasta } = construida('agora');
+  const main = (rel) => {
+    const html = lerSaida(pasta, `${rel}/index.html`);
+    return html.slice(html.indexOf('<main'), html.indexOf('</main>'));
+  };
+  for (const rel of ['desistir', 'termos-e-condicoes', 'como-encomendar']) {
+    assert.doesNotMatch(main(rel), /(?<!in)justifica|motivo|basta|como desistir|vê como|veja como/i, `${rel}: uma frase que empurra para desistir`);
+  }
+  for (const rel of ['desistir', 'termos-e-condicoes']) assert.match(main(rel), /14 dias/, `${rel}: sem os 14 dias`);
+  assert.match(main('termos-e-condicoes'), /Para desistires, diz-nos pelo WhatsApp, por email/);
+});
 await construcao('um só cabeçalho em todas as páginas (o logótipo, Loja, A nossa história, Contactos, a lupa e o saco; o menu do telemóvel fora dele), e o rodapé (a marca, a Loja com as categorias, a Ajuda e «Fala connosco»), sem o nome, o NIF, a morada nem o número', () => {
   const { pasta } = construida('producao');
   for (const { rel, html } of paginasHtml(pasta)) {

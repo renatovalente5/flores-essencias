@@ -1,6 +1,6 @@
 titulo: Termos e condições
 descricao: As condições das encomendas da Flores & Essências: quem vende, preços e portes, como se encomenda pelo WhatsApp, prazos, peças personalizadas, desistência e garantia.
-atualizado: 2026-11-16
+atualizado: 2026-11-22
 ---
 ## Quem vende
 
@@ -52,7 +52,7 @@ Escrevemos o nome exatamente como nos indicares, com os acentos e as maiúsculas
 
 **As peças feitas à tua medida não têm direito de livre resolução** desde a confirmação da encomenda, mesmo que ainda não as tenhamos começado: são as que levam um nome, ou as cores, o aroma ou outro pormenor que nos pediste (Decreto-Lei n.º 24/2014, artigo 17.º, n.º 1, alínea c)). Escolher apenas uma peça como a mostramos, nas cores da fotografia, não a torna personalizada.
 
-As outras peças podem ser devolvidas: tens 14 dias a contar do dia em que as recebes para desistir da compra, sem dar qualquer justificação. Basta dizeres-nos que desistes: pelo WhatsApp, por email ou com o formulário da página [Desistir de uma compra](/desistir/).
+As outras peças podem ser devolvidas: tens 14 dias a contar do dia em que as recebes para desistir da compra. Para desistires, diz-nos pelo WhatsApp, por email ou com o formulário da página [Desistir de uma compra](/desistir/).
 
 Devolvemos tudo o que pagaste por essas peças, incluindo os portes de envio (até ao valor do envio mais barato), em 14 dias a contar da tua comunicação e pelo mesmo meio de pagamento. Podemos esperar pelas peças, ou pela prova de que as enviaste, antes de reembolsar. Tens 14 dias a contar da comunicação para as devolver, sem uso além do necessário para as ver. Os custos da devolução ficam a teu cargo.
 
